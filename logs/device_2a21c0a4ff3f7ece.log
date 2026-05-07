@@ -1,0 +1,53 @@
+2026-05-04 14:54:45 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Thiết bị trong worker: serial=2a21c0a4ff3f7ece model=SM_N960F loai=real (log chi tiết quá trình chạy ở file này)
+2026-05-04 14:54:45 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker started for 2a21c0a4ff3f7ece
+2026-05-04 14:54:48 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Appium started for 2a21c0a4ff3f7ece at http://127.0.0.1:4723 after 1 attempt(s)
+2026-05-04 14:54:53 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Driver created for 2a21c0a4ff3f7ece
+2026-05-04 14:54:53 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Starting Google search script for 2a21c0a4ff3f7ece
+2026-05-04 14:55:03 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Google search script completed for 2a21c0a4ff3f7ece query=kienthucmo.com
+2026-05-04 14:55:04 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 15:03:06 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Thiết bị trong worker: serial=2a21c0a4ff3f7ece model=SM_N960F loai=real (log chi tiết quá trình chạy ở file này)
+2026-05-04 15:03:06 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker started for 2a21c0a4ff3f7ece
+2026-05-04 15:03:09 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Appium started for 2a21c0a4ff3f7ece at http://127.0.0.1:4723 after 1 attempt(s)
+2026-05-04 15:03:13 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Driver created for 2a21c0a4ff3f7ece
+2026-05-04 15:03:13 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Starting TikTok like script for 2a21c0a4ff3f7ece
+2026-05-04 15:03:13 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Trying activate_app(com.zhiliaoapp.musically) for 2a21c0a4ff3f7ece
+2026-05-04 15:04:33 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | TikTok like action clicked on 2a21c0a4ff3f7ece package=com.zhiliaoapp.musically
+2026-05-04 15:04:33 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 15:26:46 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Thiết bị trong worker: serial=2a21c0a4ff3f7ece model=SM_N960F loai=real (log chi tiết quá trình chạy ở file này)
+2026-05-04 15:26:46 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker started for 2a21c0a4ff3f7ece
+2026-05-04 15:26:46 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Appium started for 2a21c0a4ff3f7ece at http://127.0.0.1:4723 after 1 attempt(s)
+2026-05-04 15:26:50 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Driver created for 2a21c0a4ff3f7ece
+2026-05-04 15:26:50 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Starting TikTok like script for 2a21c0a4ff3f7ece
+2026-05-04 15:26:50 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Trying activate_app(com.zhiliaoapp.musically) for 2a21c0a4ff3f7ece
+2026-05-04 15:26:59 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | TikTok like action clicked on 2a21c0a4ff3f7ece package=com.zhiliaoapp.musically
+2026-05-04 15:26:59 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 16:31:51 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Thiết bị trong worker: serial=2a21c0a4ff3f7ece model=SM_N960F loai=real (log chi tiết quá trình chạy ở file này)
+2026-05-04 16:31:51 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker started for 2a21c0a4ff3f7ece
+2026-05-04 16:31:54 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Appium started for 2a21c0a4ff3f7ece at http://127.0.0.1:4723 after 1 attempt(s)
+2026-05-04 16:31:58 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Driver created for 2a21c0a4ff3f7ece
+2026-05-04 16:31:58 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Starting TikTok like script for 2a21c0a4ff3f7ece
+2026-05-04 16:31:58 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Trying activate_app(com.zhiliaoapp.musically) for 2a21c0a4ff3f7ece
+2026-05-04 16:32:08 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | TikTok like action clicked on 2a21c0a4ff3f7ece package=com.zhiliaoapp.musically
+2026-05-04 16:32:09 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 16:50:52 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Thiết bị trong worker: serial=2a21c0a4ff3f7ece model=SM_N960F loai=real (log chi tiết quá trình chạy ở file này)
+2026-05-04 16:50:52 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker started for 2a21c0a4ff3f7ece
+2026-05-04 16:50:54 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Appium started for 2a21c0a4ff3f7ece at http://127.0.0.1:4723 after 1 attempt(s)
+2026-05-04 16:50:59 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Driver created for 2a21c0a4ff3f7ece
+2026-05-04 16:50:59 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Starting TikTok like script for 2a21c0a4ff3f7ece
+2026-05-04 16:50:59 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Trying activate_app(com.zhiliaoapp.musically) for 2a21c0a4ff3f7ece
+2026-05-04 16:51:05 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | TikTok like action clicked on 2a21c0a4ff3f7ece package=com.zhiliaoapp.musically
+2026-05-04 16:51:05 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 16:53:12 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Thiết bị trong worker: serial=2a21c0a4ff3f7ece model=SM_N960F loai=real (log chi tiết quá trình chạy ở file này)
+2026-05-04 16:53:12 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker started for 2a21c0a4ff3f7ece
+2026-05-04 16:53:12 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Appium started for 2a21c0a4ff3f7ece at http://127.0.0.1:4723 after 1 attempt(s)
+2026-05-04 16:53:17 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Driver created for 2a21c0a4ff3f7ece
+2026-05-04 16:53:17 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Starting Google search script for 2a21c0a4ff3f7ece
+2026-05-04 16:53:28 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Google search script completed for 2a21c0a4ff3f7ece query=kienthucmo.com
+2026-05-04 16:53:29 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 16:57:43 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Thiết bị trong worker: serial=2a21c0a4ff3f7ece model=SM_N960F loai=real (log chi tiết quá trình chạy ở file này)
+2026-05-04 16:57:43 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker started for 2a21c0a4ff3f7ece
+2026-05-04 16:57:43 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Appium started for 2a21c0a4ff3f7ece at http://127.0.0.1:4723 after 1 attempt(s)
+2026-05-04 16:57:47 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Driver created for 2a21c0a4ff3f7ece
+2026-05-04 16:57:47 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Starting Google search script for 2a21c0a4ff3f7ece
+2026-05-04 16:57:57 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Google search script completed for 2a21c0a4ff3f7ece query=kienthucmo.com
+2026-05-04 16:57:57 | INFO | worker-2a21c0a4ff3f7ece | device.2a21c0a4ff3f7ece | Worker completed successfully for 2a21c0a4ff3f7ece

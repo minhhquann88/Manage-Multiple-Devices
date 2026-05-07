@@ -1,0 +1,56 @@
+2026-05-04 11:14:39 | INFO | worker-emulator-5554 | device.emulator-5554 | Thiết bị trong worker: serial=emulator-5554 model=sdk_gphone_x86 loai=emulator (log chi tiết quá trình chạy ở file này)
+2026-05-04 11:14:39 | INFO | worker-emulator-5554 | device.emulator-5554 | Worker started for emulator-5554
+2026-05-04 11:14:41 | INFO | worker-emulator-5554 | device.emulator-5554 | Appium started for emulator-5554 at http://127.0.0.1:4723 after 1 attempt(s)
+2026-05-04 11:14:44 | INFO | worker-emulator-5554 | device.emulator-5554 | Driver created for emulator-5554
+2026-05-04 11:14:44 | INFO | worker-emulator-5554 | device.emulator-5554 | Starting Google search script for emulator-5554
+2026-05-04 11:14:53 | INFO | worker-emulator-5554 | device.emulator-5554 | Google search script completed for emulator-5554 query=kienthucmo.com
+2026-05-04 11:14:53 | INFO | worker-emulator-5554 | device.emulator-5554 | Worker completed successfully for emulator-5554
+2026-05-04 13:38:26 | INFO | worker-emulator-5554 | device.emulator-5554 | Thiết bị trong worker: serial=emulator-5554 model=sdk_gphone_x86 loai=emulator (log chi tiết quá trình chạy ở file này)
+2026-05-04 13:38:26 | INFO | worker-emulator-5554 | device.emulator-5554 | Worker started for emulator-5554
+2026-05-04 13:38:30 | INFO | worker-emulator-5554 | device.emulator-5554 | Appium started for emulator-5554 at http://127.0.0.1:4723 after 1 attempt(s)
+2026-05-04 13:38:36 | INFO | worker-emulator-5554 | device.emulator-5554 | Driver created for emulator-5554
+2026-05-04 13:38:36 | INFO | worker-emulator-5554 | device.emulator-5554 | Starting Google search script for emulator-5554
+2026-05-04 13:38:45 | INFO | worker-emulator-5554 | device.emulator-5554 | Google search script completed for emulator-5554 query=kienthucmo.com
+2026-05-04 13:38:46 | INFO | worker-emulator-5554 | device.emulator-5554 | Worker completed successfully for emulator-5554
+2026-05-04 14:54:45 | INFO | worker-emulator-5554 | device.emulator-5554 | Thiết bị trong worker: serial=emulator-5554 model=sdk_gphone_x86 loai=emulator (log chi tiết quá trình chạy ở file này)
+2026-05-04 14:54:45 | INFO | worker-emulator-5554 | device.emulator-5554 | Worker started for emulator-5554
+2026-05-04 14:54:48 | INFO | worker-emulator-5554 | device.emulator-5554 | Appium started for emulator-5554 at http://127.0.0.1:4724 after 1 attempt(s)
+2026-05-04 14:54:53 | INFO | worker-emulator-5554 | device.emulator-5554 | Driver created for emulator-5554
+2026-05-04 14:54:53 | INFO | worker-emulator-5554 | device.emulator-5554 | Starting Google search script for emulator-5554
+2026-05-04 14:55:02 | INFO | worker-emulator-5554 | device.emulator-5554 | Google search script completed for emulator-5554 query=kienthucmo.com
+2026-05-04 14:55:02 | INFO | worker-emulator-5554 | device.emulator-5554 | Worker completed successfully for emulator-5554
+2026-05-04 15:03:06 | INFO | worker-emulator-5554 | device.emulator-5554 | Thiết bị trong worker: serial=emulator-5554 model=sdk_gphone_x86 loai=emulator (log chi tiết quá trình chạy ở file này)
+2026-05-04 15:03:06 | INFO | worker-emulator-5554 | device.emulator-5554 | Worker started for emulator-5554
+2026-05-04 15:03:09 | INFO | worker-emulator-5554 | device.emulator-5554 | Appium started for emulator-5554 at http://127.0.0.1:4724 after 1 attempt(s)
+2026-05-04 15:03:11 | INFO | worker-emulator-5554 | device.emulator-5554 | Driver created for emulator-5554
+2026-05-04 15:03:11 | INFO | worker-emulator-5554 | device.emulator-5554 | Starting TikTok like script for emulator-5554
+2026-05-04 15:03:11 | INFO | worker-emulator-5554 | device.emulator-5554 | Trying activate_app(com.zhiliaoapp.musically) for emulator-5554
+2026-05-04 15:03:11 | INFO | worker-emulator-5554 | device.emulator-5554 | Trying activate_app(com.ss.android.ugc.trill) for emulator-5554
+2026-05-04 15:03:35 | ERROR | worker-emulator-5554 | device.emulator-5554 | Worker failed for emulator-5554
+Traceback (most recent call last):
+  File "E:\Tiktok_Mini_Tool\Manage Multiple Devices\core\worker.py", line 123, in run
+    self.dependencies.script.run(driver, script_context)
+  File "E:\Tiktok_Mini_Tool\Manage Multiple Devices\user_scripts\tiktok_like.py", line 40, in run
+    raise RuntimeError(
+RuntimeError: Could not find TikTok Like button. Open a video in feed and verify account/session state.
+2026-05-04 16:50:52 | INFO | worker-emulator-5554 | device.emulator-5554 | Thiết bị trong worker: serial=emulator-5554 model=sdk_gphone_x86 loai=emulator (log chi tiết quá trình chạy ở file này)
+2026-05-04 16:50:52 | INFO | worker-emulator-5554 | device.emulator-5554 | Worker started for emulator-5554
+2026-05-04 16:50:54 | INFO | worker-emulator-5554 | device.emulator-5554 | Appium started for emulator-5554 at http://127.0.0.1:4724 after 1 attempt(s)
+2026-05-04 16:51:00 | INFO | worker-emulator-5554 | device.emulator-5554 | Driver created for emulator-5554
+2026-05-04 16:51:00 | INFO | worker-emulator-5554 | device.emulator-5554 | Starting TikTok like script for emulator-5554
+2026-05-04 16:51:00 | INFO | worker-emulator-5554 | device.emulator-5554 | Trying activate_app(com.zhiliaoapp.musically) for emulator-5554
+2026-05-04 16:51:00 | INFO | worker-emulator-5554 | device.emulator-5554 | Trying activate_app(com.ss.android.ugc.trill) for emulator-5554
+2026-05-04 16:51:23 | ERROR | worker-emulator-5554 | device.emulator-5554 | Worker failed for emulator-5554
+Traceback (most recent call last):
+  File "E:\Tiktok_Mini_Tool\Manage Multiple Devices\core\worker.py", line 123, in run
+    self.dependencies.script.run(driver, script_context)
+  File "E:\Tiktok_Mini_Tool\Manage Multiple Devices\user_scripts\tiktok_like.py", line 40, in run
+    raise RuntimeError(
+RuntimeError: Could not find TikTok Like button. Open a video in feed and verify account/session state.
+2026-05-04 16:53:12 | INFO | worker-emulator-5554 | device.emulator-5554 | Thiết bị trong worker: serial=emulator-5554 model=sdk_gphone_x86 loai=emulator (log chi tiết quá trình chạy ở file này)
+2026-05-04 16:53:12 | INFO | worker-emulator-5554 | device.emulator-5554 | Worker started for emulator-5554
+2026-05-04 16:53:12 | INFO | worker-emulator-5554 | device.emulator-5554 | Appium started for emulator-5554 at http://127.0.0.1:4724 after 1 attempt(s)
+2026-05-04 16:53:15 | INFO | worker-emulator-5554 | device.emulator-5554 | Driver created for emulator-5554
+2026-05-04 16:53:15 | INFO | worker-emulator-5554 | device.emulator-5554 | Starting Google search script for emulator-5554
+2026-05-04 16:53:24 | INFO | worker-emulator-5554 | device.emulator-5554 | Google search script completed for emulator-5554 query=kienthucmo.com
+2026-05-04 16:53:25 | INFO | worker-emulator-5554 | device.emulator-5554 | Worker completed successfully for emulator-5554

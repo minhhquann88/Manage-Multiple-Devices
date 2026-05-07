@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng điều khiển — Đa thiết bị</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">Automation</p>
+        <h1>Manage Multiple Devices</h1>
+        <p class="summary">Trình quản lý đa thiết bị</p>
+      </div>
+      <nav class="nav" id="sidebar-nav" aria-label="Khu vực chính">
+        <button type="button" class="nav-item active" data-section="devices">Thiết bị</button>
+        <button type="button" class="nav-item" data-section="jobs">Tác vụ &amp; phiên chạy</button>
+        <button type="button" class="nav-item" data-section="health">Sức khỏe trước chạy</button>
+        <button type="button" class="nav-item" data-section="monitor">Theo dõi &amp; log</button>
+        <button type="button" class="nav-item" data-section="settings">Cài đặt</button>
+      </nav>
+      <section class="sidebar-card">
+        <p class="card-label">Phiên gần nhất</p>
+        <div id="sidebar-run-status" class="muted small">—</div>
+      </section>
+    </aside>
+
+    <main class="content">
+      <header class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">Dashboard</p>
+          <h2>Tổng quan hệ thống</h2>
+          <p class="hero-copy">Thiết bị, tác vụ, kiểm tra môi trường, giới hạn song song và nhật ký — một luồng vận hành rõ ràng.</p>
+        </div>
+        <button type="button" class="ghost-button hero-refresh" id="btn-refresh" title="Làm mới ADB &amp; API">Làm mới</button>
+      </header>
+
+      <section class="quick-toolbar" aria-label="Khởi chạy nhanh">
+        <div class="quick-toolbar-inner">
+          <label class="toolbar-field toolbar-script-wide">
+            <span>Loại tác vụ (script)</span>
+            <select id="toolbar-script" title="Script trong thư mục user_scripts"></select>
+          </label>
+          <fieldset class="toolbar-targets">
+            <legend class="sr-only">Phạm vi thiết bị</legend>
+            <label class="seg"><input type="radio" name="target" value="all" checked /> Tất cả</label>
+            <label class="seg"><input type="radio" name="target" value="selected" /> Đã chọn</label>
+          </fieldset>
+          <p class="toolbar-concurrency muted small" id="toolbar-concurrency-hint" title="Cấu hình trong tab Cài đặt">Song song: —</p>
+          <div class="toolbar-actions">
+            <button type="button" class="primary-button btn-launch" id="btn-run-primary">Khởi chạy</button>
+            <button type="button" class="ghost-button btn-danger-outline" id="btn-stop-run" disabled title="Dừng tiến trình run_job">Dừng</button>
+            <button type="button" class="ghost-button" id="btn-pause-run" disabled title="Tạm dừng trước khi spawn worker tiếp">Tạm dừng</button>
+            <button type="button" class="ghost-button" id="btn-resume-run" title="Tiếp tục spawn worker">Tiếp tục</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="summary-board" id="summary-board" aria-live="polite">
+        <article class="summary-tile">
+          <span class="summary-label">Kết nối</span>
+          <span class="summary-value" id="sum-total">0</span>
+        </article>
+        <article class="summary-tile tone-ready">
+          <span class="summary-label">Sẵn sàng</span>
+          <span class="summary-value" id="sum-idle">0</span>
+        </article>
+        <article class="summary-tile tone-active">
+          <span class="summary-label">Đang chạy</span>
+          <span class="summary-value" id="sum-running">0</span>
+        </article>
+        <article class="summary-tile tone-ok">
+          <span class="summary-label">Hoàn thành</span>
+          <span class="summary-value" id="sum-success">0</span>
+        </article>
+        <article class="summary-tile tone-bad">
+          <span class="summary-label">Sự cố</span>
+          <span class="summary-value" id="sum-failed">0</span>
+        </article>
+        <article class="summary-tile tone-muted">
+          <span class="summary-label">Giả lập</span>
+          <span class="summary-value" id="sum-emulator">0</span>
+        </article>
+        <article class="summary-tile tone-muted">
+          <span class="summary-label">Máy thật</span>
+          <span class="summary-value" id="sum-real">0</span>
+        </article>
+      </section>
+
+      <p id="global-error" class="banner-error hidden" role="alert"></p>
+
+      <section class="section panel section-active" id="section-devices" data-section-panel="devices">
+        <div class="panel-header">
+          <div>
+            <p class="card-label">ADB</p>
+            <h3>Danh sách thiết bị</h3>
+          </div>
+          <label class="inline-check">
+            <input type="checkbox" id="select-all-devices" />
+            Chọn tất cả
+          </label>
+        </div>
+        <p class="muted small panel-hint">Chọn thiết bị rồi dùng <strong>Tất cả / Đã chọn</strong> trên thanh công cụ để giới hạn phiên chạy. Cổng Appium gán theo slot — xem tab Cài đặt nếu cần chỉnh dải cổng.</p>
+        <div class="table-wrap">
+          <table class="data-table data-table-wide" id="device-table">
+            <thead>
+              <tr>
+                <th class="col-check"></th>
+                <th class="col-idx">#</th>
+                <th>Hiển thị</th>
+                <th>Serial / UID</th>
+                <th>Model</th>
+                <th>Product</th>
+                <th>Codename</th>
+                <th>Transport</th>
+                <th>USB</th>
+                <th>Loại</th>
+                <th>Slot</th>
+                <th>Trạng thái</th>
+                <th>Ghi chú lần chạy</th>
+              </tr>
+            </thead>
+            <tbody id="device-table-body">
+              <tr><td colspan="13" class="muted center">Đang tải…</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="run-live-block" id="run-live-block">
+          <div class="run-live-head">
+            <h4 class="run-live-title">Log khi chạy (quy mô lớn)</h4>
+            <span class="run-live-badge muted small" id="run-live-status">—</span>
+          </div>
+          <p class="muted small run-live-hint">
+            Chọn nguồn log và thiết bị theo bộ lọc. Thiết kế này phù hợp khi có nhiều máy (50-100+), tránh quá nhiều tab.
+          </p>
+          <div class="log-control-bar">
+            <label class="toolbar-field">
+              <span>Nguồn</span>
+              <select id="live-log-source">
+                <option value="framework">Hệ thống (framework)</option>
+                <option value="device">Thiết bị</option>
+              </select>
+            </label>
+            <label class="toolbar-field">
+              <span>Lọc thiết bị</span>
+              <input id="live-log-filter" type="text" placeholder="Serial / model / tên..." />
+            </label>
+            <label class="toolbar-field">
+              <span>Thiết bị</span>
+              <select id="live-log-device"></select>
+            </label>
+          </div>
+          <pre class="run-live-pre" id="live-log-pre" aria-live="polite"></pre>
+        </div>
+      </section>
+
+      <section class="section panel hidden" id="section-jobs" data-section-panel="jobs">
+        <div class="panel-header">
+          <div>
+            <p class="card-label">Tác vụ</p>
+            <h3>Phiên chạy (job) trên thiết bị</h3>
+          </div>
+        </div>
+        <p class="muted panel-hint">
+          Mỗi lần <strong>Khởi chạy</strong> là một job: một script (loại tác vụ) chạy trên các máy đã chọn. Kết quả theo từng serial được ghi vào lịch sử và cột ghi chú ở tab Thiết bị.
+          Giới hạn <strong>số worker song song</strong> giúp giảm tải RAM/CPU khi nhiều máy — cấu hình ở tab <strong>Cài đặt</strong>.
+        </p>
+        <div class="insight-cards" id="jobs-insight-strip">
+          <article class="insight-card"><span class="insight-label">Tỷ lệ OK (thiết bị)</span><span class="insight-value" id="ins-jobs-rate">—</span></article>
+          <article class="insight-card"><span class="insight-label">Phiên gần đây</span><span class="insight-value" id="ins-jobs-runs">—</span></article>
+          <article class="insight-card"><span class="insight-label">Lỗi phase (mẫu)</span><span class="insight-value mono small" id="ins-jobs-phases">—</span></article>
+        </div>
+        <p class="muted small">Dữ liệu từ <code>run_history.jsonl</code>. Làm mới bằng nút dưới hoặc nút Làm mới toàn trang.</p>
+        <button type="button" class="ghost-button" id="btn-jobs-insights-refresh">Làm mới thống kê phiên</button>
+      </section>
+
+      <section class="section panel hidden" id="section-health" data-section-panel="health">
+        <div class="panel-header">
+          <div>
+            <p class="card-label">Preflight</p>
+            <h3>Sức khỏe môi trường</h3>
+          </div>
+          <div class="panel-actions-row">
+            <button type="button" class="ghost-button" id="btn-health-refresh">Kiểm tra lại</button>
+            <button type="button" class="primary-button" id="btn-health-autofix">Tự vá an toàn</button>
+          </div>
+        </div>
+        <p class="muted small panel-hint">
+          Tự vá: tạo thư mục log, sửa <code>user_settings.json</code> hỏng (backup rồi ghi mặc định). Tùy chọn gỡ <code>.pause_run</code> khi <strong>không</strong> có job đang chạy.
+        </p>
+        <label class="inline-check health-autofix-opt">
+          <input type="checkbox" id="health-remove-pause" />
+          Gỡ cờ tạm dừng spawn nếu hệ thống đang rảnh
+        </label>
+        <ul class="health-check-list" id="health-check-list" aria-live="polite"></ul>
+        <pre class="health-actions-log mono small" id="health-actions-log" hidden></pre>
+      </section>
+
+      <section class="section panel hidden panel-wide" id="section-monitor" data-section-panel="monitor">
+        <div class="panel-header">
+          <div>
+            <p class="card-label">Theo dõi</p>
+            <h3>Thống kê &amp; lịch sử &amp; file log</h3>
+          </div>
+          <button type="button" class="ghost-button" id="btn-monitor-refresh">Làm mới khu vực này</button>
+        </div>
+        <div class="insight-cards monitor-insights" id="monitor-insights">
+          <article class="insight-card"><span class="insight-label">Phiên (mẫu)</span><span class="insight-value" id="ins-mon-runs">—</span></article>
+          <article class="insight-card"><span class="insight-label">Tỷ lệ OK thiết bị</span><span class="insight-value" id="ins-mon-rate">—</span></article>
+          <article class="insight-card"><span class="insight-label">Exit ≠ 0</span><span class="insight-value" id="ins-mon-exit">—</span></article>
+        </div>
+        <h4 class="subheading">Lịch sử chạy</h4>
+        <div class="table-wrap history-table-wrap">
+          <table class="data-table history-table" id="history-table">
+            <thead>
+              <tr>
+                <th>Thời điểm</th>
+                <th>Tác vụ</th>
+                <th>Exit</th>
+                <th>Kết quả (tóm tắt)</th>
+              </tr>
+            </thead>
+            <tbody id="history-tbody">
+              <tr><td colspan="4" class="muted center">Đang tải…</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel-header history-files-head">
+          <div>
+            <p class="card-label">File log</p>
+            <h3>Nội dung file trên đĩa</h3>
+          </div>
+          <button type="button" class="ghost-button" id="btn-log-refresh">Làm mới nội dung tab</button>
+        </div>
+        <p class="muted small panel-hint">Dùng bộ lọc + chọn thiết bị để xem log nhanh khi số lượng máy lớn.</p>
+        <div class="log-browser">
+          <div class="log-control-bar archive-log-controls">
+            <label class="toolbar-field">
+              <span>Nguồn</span>
+              <select id="archive-log-source">
+                <option value="framework">Framework</option>
+                <option value="device">Thiết bị</option>
+              </select>
+            </label>
+            <label class="toolbar-field">
+              <span>Lọc thiết bị</span>
+              <input id="archive-log-filter" type="text" placeholder="Serial / model / tên..." />
+            </label>
+            <label class="toolbar-field">
+              <span>Thiết bị</span>
+              <select id="archive-log-device"></select>
+            </label>
+          </div>
+          <pre class="log-viewer" id="log-viewer"></pre>
+        </div>
+      </section>
+
+      <section class="section panel hidden" id="section-settings" data-section-panel="settings">
+        <div class="panel-header">
+          <div>
+            <p class="card-label">Cấu hình</p>
+            <h3>Cài đặt runtime</h3>
+          </div>
+          <button type="button" class="primary-button" id="btn-settings-save">Lưu vào config/user_settings.json</button>
+        </div>
+        <p class="muted small panel-hint">Giá trị ghi đè mặc định trong code. <code>max_parallel_workers = 0</code> nghĩa là không giới hạn (spawn tất cả cùng lúc).</p>
+        <form class="settings-grid" id="settings-form" onsubmit="return false;">
+          <label>
+            <span>Script mặc định</span>
+            <input type="text" id="set-script-name" autocomplete="off" />
+          </label>
+          <label>
+            <span>max_parallel_workers (0 = không giới hạn)</span>
+            <input type="number" id="set-max-parallel" min="0" step="1" />
+          </label>
+          <label>
+            <span>worker_result_timeout_seconds</span>
+            <input type="number" id="set-worker-timeout" min="5" step="1" />
+          </label>
+          <label>
+            <span>appium_port_start</span>
+            <input type="number" id="set-appium-port" min="1024" step="1" />
+          </label>
+          <label>
+            <span>system_port_start</span>
+            <input type="number" id="set-system-port" min="1024" step="1" />
+          </label>
+        </form>
+        <p class="muted small" id="settings-save-status" role="status"></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "results": [
+    {
+      "device_serial": "2a21c0a4ff3f7ece",
+      "success": true,
+      "message": "Worker completed successfully for 2a21c0a4ff3f7ece",
+      "phase": "success",
+      "attempts": 1
+    }
+  ]
+}

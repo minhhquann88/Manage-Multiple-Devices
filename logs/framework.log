@@ -1,0 +1,45 @@
+2026-05-04 11:14:38 | INFO | MainProcess | framework | Tom tat orchestrator: script=google_search so_thiet_bi=1 serials=['emulator-5554']
+2026-05-04 11:14:38 | INFO | MainProcess | framework | Da spawn worker: serial=emulator-5554 process=worker-emulator-5554
+2026-05-04 11:14:53 | INFO | MainProcess | framework | Ket qua worker: serial=emulator-5554 success=True phase=success attempts=1 msg=Worker completed successfully for emulator-5554
+2026-05-04 11:14:53 | INFO | MainProcess | framework | Worker process ket thuc: worker-emulator-5554 exitcode=0
+2026-05-04 11:14:53 | INFO | MainProcess | framework | Tom tat lan chay: tong=1 thanh_cong=1 loi=0 phase_counts={<WorkerPhase.SUCCESS: 'success'>: 1}
+2026-05-04 13:38:26 | INFO | MainProcess | framework | Tom tat orchestrator: script=google_search so_thiet_bi=1 serials=['emulator-5554'] max_parallel=full timeout_s=120.0
+2026-05-04 13:38:26 | INFO | MainProcess | framework | Da spawn worker: serial=emulator-5554 process=worker-emulator-5554 index=0
+2026-05-04 13:38:46 | INFO | MainProcess | framework | Ket qua worker: serial=emulator-5554 success=True phase=success attempts=1 msg=Worker completed successfully for emulator-5554
+2026-05-04 13:38:46 | INFO | MainProcess | framework | Tom tat lan chay: tong=1 thanh_cong=1 loi=0 phase_counts={<WorkerPhase.SUCCESS: 'success'>: 1}
+2026-05-04 14:54:45 | INFO | MainProcess | framework | Tom tat orchestrator: script=google_search so_thiet_bi=2 serials=['2a21c0a4ff3f7ece', 'emulator-5554'] max_parallel=full timeout_s=120.0
+2026-05-04 14:54:45 | INFO | MainProcess | framework | Da spawn worker: serial=2a21c0a4ff3f7ece process=worker-2a21c0a4ff3f7ece index=0
+2026-05-04 14:54:45 | INFO | MainProcess | framework | Da spawn worker: serial=emulator-5554 process=worker-emulator-5554 index=1
+2026-05-04 14:55:02 | INFO | MainProcess | framework | Ket qua worker: serial=emulator-5554 success=True phase=success attempts=1 msg=Worker completed successfully for emulator-5554
+2026-05-04 14:55:04 | INFO | MainProcess | framework | Ket qua worker: serial=2a21c0a4ff3f7ece success=True phase=success attempts=1 msg=Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 14:55:04 | INFO | MainProcess | framework | Tom tat lan chay: tong=2 thanh_cong=2 loi=0 phase_counts={<WorkerPhase.SUCCESS: 'success'>: 2}
+2026-05-04 15:03:06 | INFO | MainProcess | framework | Tom tat orchestrator: script=tiktok_like so_thiet_bi=2 serials=['2a21c0a4ff3f7ece', 'emulator-5554'] max_parallel=full timeout_s=120.0
+2026-05-04 15:03:06 | INFO | MainProcess | framework | Da spawn worker: serial=2a21c0a4ff3f7ece process=worker-2a21c0a4ff3f7ece index=0
+2026-05-04 15:03:06 | INFO | MainProcess | framework | Da spawn worker: serial=emulator-5554 process=worker-emulator-5554 index=1
+2026-05-04 15:03:35 | INFO | MainProcess | framework | Ket qua worker: serial=emulator-5554 success=False phase=script_run attempts=1 msg=RuntimeError: Could not find TikTok Like button. Open a video in feed and verify account/session state.
+2026-05-04 15:04:33 | INFO | MainProcess | framework | Ket qua worker: serial=2a21c0a4ff3f7ece success=True phase=success attempts=1 msg=Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 15:04:33 | INFO | MainProcess | framework | Tom tat lan chay: tong=2 thanh_cong=1 loi=1 phase_counts={<WorkerPhase.SCRIPT_RUN: 'script_run'>: 1, <WorkerPhase.SUCCESS: 'success'>: 1}
+2026-05-04 15:26:45 | INFO | MainProcess | framework | Tom tat orchestrator: script=tiktok_like so_thiet_bi=1 serials=['2a21c0a4ff3f7ece'] max_parallel=full timeout_s=120.0
+2026-05-04 15:26:45 | INFO | MainProcess | framework | Da spawn worker: serial=2a21c0a4ff3f7ece process=worker-2a21c0a4ff3f7ece index=0
+2026-05-04 15:26:59 | INFO | MainProcess | framework | Ket qua worker: serial=2a21c0a4ff3f7ece success=True phase=success attempts=1 msg=Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 15:26:59 | INFO | MainProcess | framework | Tom tat lan chay: tong=1 thanh_cong=1 loi=0 phase_counts={<WorkerPhase.SUCCESS: 'success'>: 1}
+2026-05-04 16:31:51 | INFO | MainProcess | framework | Tom tat orchestrator: script=tiktok_like so_thiet_bi=1 serials=['2a21c0a4ff3f7ece'] max_parallel=full timeout_s=120.0
+2026-05-04 16:31:51 | INFO | MainProcess | framework | Da spawn worker: serial=2a21c0a4ff3f7ece process=worker-2a21c0a4ff3f7ece index=0
+2026-05-04 16:32:09 | INFO | MainProcess | framework | Ket qua worker: serial=2a21c0a4ff3f7ece success=True phase=success attempts=1 msg=Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 16:32:09 | INFO | MainProcess | framework | Tom tat lan chay: tong=1 thanh_cong=1 loi=0 phase_counts={<WorkerPhase.SUCCESS: 'success'>: 1}
+2026-05-04 16:50:51 | INFO | MainProcess | framework | Tom tat orchestrator: script=tiktok_like so_thiet_bi=2 serials=['2a21c0a4ff3f7ece', 'emulator-5554'] max_parallel=full timeout_s=120.0
+2026-05-04 16:50:51 | INFO | MainProcess | framework | Da spawn worker: serial=2a21c0a4ff3f7ece process=worker-2a21c0a4ff3f7ece index=0
+2026-05-04 16:50:51 | INFO | MainProcess | framework | Da spawn worker: serial=emulator-5554 process=worker-emulator-5554 index=1
+2026-05-04 16:51:05 | INFO | MainProcess | framework | Ket qua worker: serial=2a21c0a4ff3f7ece success=True phase=success attempts=1 msg=Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 16:51:23 | INFO | MainProcess | framework | Ket qua worker: serial=emulator-5554 success=False phase=script_run attempts=1 msg=RuntimeError: Could not find TikTok Like button. Open a video in feed and verify account/session state.
+2026-05-04 16:51:23 | INFO | MainProcess | framework | Tom tat lan chay: tong=2 thanh_cong=1 loi=1 phase_counts={<WorkerPhase.SUCCESS: 'success'>: 1, <WorkerPhase.SCRIPT_RUN: 'script_run'>: 1}
+2026-05-04 16:53:12 | INFO | MainProcess | framework | Tom tat orchestrator: script=google_search so_thiet_bi=2 serials=['2a21c0a4ff3f7ece', 'emulator-5554'] max_parallel=full timeout_s=120.0
+2026-05-04 16:53:12 | INFO | MainProcess | framework | Da spawn worker: serial=2a21c0a4ff3f7ece process=worker-2a21c0a4ff3f7ece index=0
+2026-05-04 16:53:12 | INFO | MainProcess | framework | Da spawn worker: serial=emulator-5554 process=worker-emulator-5554 index=1
+2026-05-04 16:53:25 | INFO | MainProcess | framework | Ket qua worker: serial=emulator-5554 success=True phase=success attempts=1 msg=Worker completed successfully for emulator-5554
+2026-05-04 16:53:29 | INFO | MainProcess | framework | Ket qua worker: serial=2a21c0a4ff3f7ece success=True phase=success attempts=1 msg=Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 16:53:29 | INFO | MainProcess | framework | Tom tat lan chay: tong=2 thanh_cong=2 loi=0 phase_counts={<WorkerPhase.SUCCESS: 'success'>: 2}
+2026-05-04 16:57:42 | INFO | MainProcess | framework | Tom tat orchestrator: script=google_search so_thiet_bi=1 serials=['2a21c0a4ff3f7ece'] max_parallel=full timeout_s=120.0
+2026-05-04 16:57:42 | INFO | MainProcess | framework | Da spawn worker: serial=2a21c0a4ff3f7ece process=worker-2a21c0a4ff3f7ece index=0
+2026-05-04 16:57:57 | INFO | MainProcess | framework | Ket qua worker: serial=2a21c0a4ff3f7ece success=True phase=success attempts=1 msg=Worker completed successfully for 2a21c0a4ff3f7ece
+2026-05-04 16:57:57 | INFO | MainProcess | framework | Tom tat lan chay: tong=1 thanh_cong=1 loi=0 phase_counts={<WorkerPhase.SUCCESS: 'success'>: 1}
